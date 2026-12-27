@@ -56,7 +56,7 @@
 
 [地图验证](https://github.com/xingjieke832-stack/fm9g4bv-rescue/tree/main/evaluation/competition_map) · [模型权重与复现](https://github.com/xingjieke832-stack/fm9g4bv-rescue#trained-artifact)
 
-### [FM9G4B-V RGB 多模态训练](https://github.com/xingjieke832-stack/fm9g4bv-rgb-training)
+### [FM9G4B-V RGB 目标识别与模型微调](https://github.com/xingjieke832-stack/fm9g4bv-rgb-training)
 
 完成四轮 RGB LoRA 实验，包括标注检查、数据拆分、跨批次评估与 adapter 移植。第 4 轮配置 **3,350 张训练图**、100 张验证和 100 张测试，共 **837 次优化步**，两组评估 JSON 解析率均为 **100%**；目标镜像固定样本的推理输出与训练镜像一致。
 

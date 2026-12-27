@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="32" viewBox="0 0 98 32" role="img" aria-label="MAVROS">
+<title>MAVROS</title><rect width="98" height="32" rx="7" fill="#3C6680"/><rect x="1" y="1" width="96" height="30" rx="6" fill="none" stroke="#fff" stroke-opacity=".15"/>
+<g transform="translate(9 7) scale(.75)" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="5"/><path d="M12 12 19 5M12 2v20M2 12h20"/></g><path d="M34 7v18" stroke="#fff" stroke-opacity=".25"/><text x="42" y="20.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#fff">MAVROS</text></svg>

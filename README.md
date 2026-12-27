@@ -18,13 +18,31 @@
 
 ## 技术栈 · Tech stack
 
-| 方向 | 技术与工具 |
-| --- | --- |
-| 多模态模型与微调 | `FM9G4B-V` `PyTorch` `Transformers` `PEFT` `LoRA` `BF16` `CUDA` |
-| 视觉数据与评估 | `Python` `Pillow` `JSON` `Bounding Box` `IoU / IoU50` `SHA-256` |
-| 无人机参考工程与导航 | `ROS1 Noetic` `PX4` `MAVROS` `RealSense D435` `VINS-Fusion` `EGO-Planner` |
-| 地图及工程环境 | `FAST-LIO` `Occupancy Grid` `Ubuntu` `Git` `Bash` |
-| 在研与学习方向 | `ROS2 Jazzy` `ORB-SLAM3` `自主巡航` `避障` `人物跟随` `Int4/NF4 量化` |
+**无人机参考工程与自主导航**
+
+![ROS1 Noetic](assets/badges/ros1.svg) ![PX4](assets/badges/px4.svg) ![MAVROS](assets/badges/mavros.svg) ![RealSense D435](assets/badges/realsense.svg) ![VINS-Fusion](assets/badges/vins-fusion.svg) ![EGO-Planner](assets/badges/ego-planner.svg)
+
+**多模态模型与微调**
+
+![FM9G4B-V](assets/badges/fm9g4b-v.svg) ![PyTorch](assets/badges/pytorch.svg) ![Transformers](assets/badges/transformers.svg) ![PEFT](assets/badges/peft.svg) ![LoRA](assets/badges/lora.svg) ![BF16](assets/badges/bf16.svg) ![CUDA](assets/badges/cuda.svg)
+
+**视觉数据与模型评估**
+
+![Python](assets/badges/python.svg) ![Pillow](assets/badges/pillow.svg) ![JSON](assets/badges/json.svg) ![Bounding Box](assets/badges/bounding-box.svg) ![IoU / IoU50](assets/badges/iou.svg) ![SHA-256](assets/badges/sha256.svg)
+
+**地图与工程环境**
+
+![FAST-LIO](assets/badges/fast-lio.svg) ![Occupancy Grid](assets/badges/occupancy-grid.svg) ![Ubuntu](assets/badges/ubuntu.svg) ![Git](assets/badges/git.svg) ![Bash](assets/badges/bash.svg)
+
+**在研与学习方向**
+
+![ROS2 Jazzy](assets/badges/ros2.svg) ![ORB-SLAM3](assets/badges/orb-slam3.svg) ![Autonomous Navigation](assets/badges/navigation.svg) ![Obstacle Avoidance](assets/badges/avoidance.svg) ![Person Following](assets/badges/following.svg) ![Int4 / NF4](assets/badges/quantization.svg)
+
+## GitHub 贡献统计 · Contribution activity
+
+<p align="center"><a href="https://github.com/xingjieke832-stack"><img src="assets/contribution-stats.svg" width="100%" alt="过去 12 个月的 GitHub 贡献次数、提交、Issue、Pull Request、公开仓库及每日贡献热力图" /></a></p>
+
+<p align="center"><sub>数据来自 GitHub 贡献日历 · 每日自动刷新 · <a href="https://github.com/xingjieke832-stack/xingjieke832-stack/actions/workflows/contribution-stats.yml">更新记录</a></sub></p>
 
 ## 项目展示 · Featured projects
 

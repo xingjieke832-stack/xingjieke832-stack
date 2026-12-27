@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="410" viewBox="0 0 660 410" role="img" aria-labelledby="title desc">
+  <title id="title">Flyshark reference architecture</title>
+  <desc id="desc">Reference engineering data flow: D435 images and PX4 / MAVROS IMU to VINS-Fusion, depth and pose to EGO-Planner, then trajectory and control interface.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5 0 9z" fill="#56decb"/></marker>
+  </defs>
+  <rect width="660" height="410" rx="14" fill="#102538"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#e8f8fc">
+    <text x="30" y="38" font-size="18" font-weight="700" letter-spacing="1.2" fill="#70e8d4">FLYSHARK · REFERENCE DATA FLOW</text>
+    <g fill="#1b3a51" stroke="#476f85" stroke-width="1.5">
+      <rect x="32" y="76" width="270" height="70" rx="9"/>
+      <rect x="358" y="76" width="270" height="70" rx="9"/>
+      <rect x="32" y="195" width="270" height="70" rx="9"/>
+      <rect x="358" y="195" width="270" height="70" rx="9"/>
+      <rect x="358" y="314" width="270" height="61" rx="9"/>
+    </g>
+    <g font-size="22" font-weight="700" text-anchor="middle"><text x="167" y="106">RealSense D435</text><text x="493" y="106">PX4 / MAVROS</text><text x="167" y="225">VINS-Fusion</text><text x="493" y="225">EGO-Planner</text><text x="493" y="342">Control interface</text></g>
+    <g font-size="15" fill="#afd9e4" text-anchor="middle"><text x="167" y="128">Image / depth</text><text x="493" y="128">IMU / flight interface</text><text x="167" y="247">Visual-inertial pose</text><text x="493" y="247">Local trajectory</text><text x="493" y="363">Position command</text></g>
+    <g fill="none" stroke="#56decb" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M167 146V188"/>
+      <path d="M493 146V166H192V188"/>
+      <path d="M277 146V182H468V188"/>
+      <path d="M302 230H351"/>
+      <path d="M493 265V307"/>
+    </g>
+    <text x="32" y="315" font-size="17" font-weight="700" fill="#70e8d4">ROS1 Noetic</text>
+    <text x="32" y="339" font-size="14" fill="#a9d0df">Simulation and hardware</text>
+    <text x="32" y="359" font-size="14" fill="#a9d0df">validation in progress</text>
+  </g>
+</svg>

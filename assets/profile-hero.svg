@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">xiaoxin — UAV, autonomous navigation and multimodal AI</title>
+  <desc id="description">Dark navy engineering-themed illustration with a conceptual quadrotor, route and grid.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0a162b"/>
+      <stop offset="1" stop-color="#103e4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#4fe4cc"/>
+      <stop offset="1" stop-color="#7ecaff"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#76b8c6" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="320" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#background)"/>
+    <rect x="692" width="508" height="320" fill="url(#grid)"/>
+    <path d="M713 0V320" stroke="#77b7cf" stroke-opacity=".2"/>
+    <g opacity=".22" stroke="#81c5d1" fill="none" stroke-width="1.5">
+      <path d="M1110 320c-8-41-45-44-84-67s-48-54-32-91 17-79-21-98S888 41 877 0"/>
+      <path d="M1160 320c-18-55-62-67-104-90s-47-48-33-77 20-76-24-107S930 22 916 0"/>
+      <path d="M1195 302c-19-49-48-73-90-96s-46-45-32-75 8-69-33-102S989 9 983 0"/>
+      <path d="M1195 254c-24-39-51-51-66-78s-4-48 5-73-5-63-25-103"/>
+    </g>
+    <rect x="42" y="48" width="7" height="224" rx="3.5" fill="url(#accent)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="72" y="83" font-size="16" font-weight="700" letter-spacing="4" fill="#68e4d1">UAV &amp; MULTIMODAL AI</text>
+      <text x="68" y="163" font-size="78" font-weight="750" letter-spacing="-2" fill="#f4fcff">xiaoxin</text>
+      <text x="74" y="203" font-size="27" font-weight="600" fill="#c9e9f3">Autonomous navigation · Vision-language models</text>
+      <path d="M73 225H631" stroke="#65aabc" stroke-opacity=".25"/>
+      <g font-size="15" font-weight="600" fill="#bddee7" letter-spacing=".5">
+        <rect x="74" y="246" width="162" height="32" rx="16" fill="#183747" stroke="#497d87"/>
+        <text x="155" y="267" text-anchor="middle">ROS / PX4</text>
+        <rect x="247" y="246" width="191" height="32" rx="16" fill="#183747" stroke="#497d87"/>
+        <text x="342.5" y="267" text-anchor="middle">VIO / PLANNING</text>
+        <rect x="449" y="246" width="179" height="32" rx="16" fill="#183747" stroke="#497d87"/>
+        <text x="538.5" y="267" text-anchor="middle">VLM / LoRA</text>
+      </g>
+    </g>
+    <g stroke="#52e6ce" stroke-width="2" fill="none" opacity=".7">
+      <path d="M745 274L790 248 804 287 880 262 900 221 1009 243 1147 175" stroke-dasharray="4 5"/>
+      <circle cx="745" cy="274" r="5" fill="#52e6ce"/>
+      <circle cx="790" cy="248" r="4" fill="#103e4b"/>
+      <circle cx="880" cy="262" r="5" fill="#103e4b"/>
+      <circle cx="1009" cy="243" r="4" fill="#103e4b"/>
+      <circle cx="1147" cy="175" r="8" fill="#103e4b"/>
+    </g>
+    <g transform="translate(954 142) rotate(-12)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-25-23L-92-87M25-23L92-87M-25 23L-92 87M25 23L92 87" stroke="#8bc9de" stroke-width="17"/>
+      <path d="M-25-23L-92-87M25-23L92-87M-25 23L-92 87M25 23L92 87" stroke="#183d53" stroke-width="11"/>
+      <g fill="#0f2d3c" stroke="#6ee7d3" stroke-width="2">
+        <circle cx="-92" cy="-87" r="43"/><circle cx="92" cy="-87" r="43"/>
+        <circle cx="-92" cy="87" r="43"/><circle cx="92" cy="87" r="43"/>
+      </g>
+      <g stroke="#9ed9e7" stroke-width="3.5" fill="none" opacity=".85">
+        <path d="M-127-87h70M-92-121v68M57-87h70M92-121v68M-127 87h70M-92 53v68M57 87h70M92 53v68"/>
+      </g>
+      <g fill="#63e4d2"><circle cx="-92" cy="-87" r="6"/><circle cx="92" cy="-87" r="6"/><circle cx="-92" cy="87" r="6"/><circle cx="92" cy="87" r="6"/></g>
+      <path d="M-35-30L-19-45H19L35-30V30L19 45H-19L-35 30Z" fill="#172e43" stroke="#a9ddeb" stroke-width="2"/>
+      <rect x="-20" y="-22" width="40" height="43" rx="7" fill="#27546a" stroke="#6ee7d3"/>
+      <circle cx="0" cy="0" r="8" fill="#65e7d5"/><path d="M0-11V-30" stroke="#63e4d2" stroke-width="2.5"/>
+    </g>
+    <g stroke="#a2e9e2" opacity=".65" stroke-width="1.5"><path d="M731 27h18m-9-9v18M1158 27h18m-9-9v18M1158 293h18m-9-9v18"/></g>
+  </g>
+</svg>

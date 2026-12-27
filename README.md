@@ -28,11 +28,29 @@
 
 ## 项目展示 · Featured projects
 
-| 项目与内容 | 架构 / 实验预览 |
-| --- | --- |
-| **[Flyshark 无人机自主导航研究](https://github.com/xingjieke832-stack/flyshark-drone-research)**<br><br>大学生创新创业训练项目。以 Flyshark / Fast-Drone-250 参考工程为基础，研究视觉惯性定位、飞控通信、路径规划和自主飞行。已建立 30 天推进计划、源码地图、实操手册和任务清单；仿真与实机运行结果待逐项验证。<br><br>[研究任务](https://github.com/xingjieke832-stack/flyshark-drone-research/issues) · [项目文档](https://github.com/xingjieke832-stack/flyshark-drone-research#从哪里开始) | <img src="assets/flyshark-reference.svg" alt="Flyshark 参考工程的数据流示意图" width="260" /><br><sub>参考工程架构；仿真与实机验证进行中</sub> |
-| **[FM9G4B-V 无人搜救栅格目标识别](https://github.com/xingjieke832-stack/fm9g4bv-rescue)**<br><br>赛事黑白栅格图目标定位实验。完成三轮 BF16 LoRA 训练及同图评估，保存 adapter 权重、训练日志、逐图预测与实际地图离线验证。第 3 轮在相似生成图的 30 张旧回归集上平均 IoU 达 **0.5867**；实际地图定位仍待验收。<br><br>[地图验证](https://github.com/xingjieke832-stack/fm9g4bv-rescue/tree/main/evaluation/competition_map) · [模型权重与复现](https://github.com/xingjieke832-stack/fm9g4bv-rescue#trained-artifact) | <img src="assets/rescue-grid-validation.png" alt="比赛镜像历史栅格图第二轮模型预测叠框，有明显位置偏差" width="260" /><br><sub>实际生成地图的离线预测叠框</sub> |
-| **[FM9G4B-V RGB 多模态训练](https://github.com/xingjieke832-stack/fm9g4bv-rgb-training)**<br><br>完成四轮 RGB LoRA 实验，包括标注检查、数据拆分、跨批次评估与 adapter 移植。第 4 轮配置 **3,350 张训练图**、100 张验证和 100 张测试，共 **837 次优化步**；测试微平均精确率 50.5%、召回率 50.2%，比赛识别精度仍待验收。<br><br>[第四轮训练报告](https://github.com/xingjieke832-stack/fm9g4bv-rgb-training/blob/main/progress/2026-09-19-rgb-round4.md) · [量化部署方案](https://github.com/xingjieke832-stack/fm9g4bv-rgb-training/blob/main/docs/QUANTIZATION.md) | <img src="assets/rgb-round4-preview.jpg" alt="RGB 第四轮随机预测预览，绿色真值框、红色预测框" width="260" /><br><sub>第四轮随机测试图预测与标注对照</sub> |
+### [Flyshark 无人机自主导航研究](https://github.com/xingjieke832-stack/flyshark-drone-research)
+
+大学生创新创业训练项目。以 Flyshark / Fast-Drone-250 为参考工程，研究视觉惯性定位、飞控通信、路径规划和自主飞行。已建立 30 天推进计划、源码地图、实操手册和任务清单；仿真与实机运行结果待逐项验证。
+
+<p align="center"><img src="assets/flyshark-reference.svg" alt="Flyshark 参考工程的数据流示意图" width="440" /><br><sub>参考工程架构 · 仿真与实机验证进行中</sub></p>
+
+[研究任务](https://github.com/xingjieke832-stack/flyshark-drone-research/issues) · [项目文档](https://github.com/xingjieke832-stack/flyshark-drone-research#从哪里开始)
+
+### [FM9G4B-V 无人搜救栅格目标识别](https://github.com/xingjieke832-stack/fm9g4bv-rescue)
+
+完成三轮 BF16 LoRA 训练及同图评估，保存 adapter 权重、训练日志、逐图预测与实际地图离线验证。第 3 轮在相似生成图的 30 张旧回归集上平均 IoU 达 **0.5867**；实际地图定位仍待验收。
+
+<p align="center"><img src="assets/rescue-grid-validation.png" alt="比赛镜像历史栅格图第二轮模型预测叠框，有明显位置偏差" width="440" /><br><sub>实际生成地图的离线预测叠框</sub></p>
+
+[地图验证](https://github.com/xingjieke832-stack/fm9g4bv-rescue/tree/main/evaluation/competition_map) · [模型权重与复现](https://github.com/xingjieke832-stack/fm9g4bv-rescue#trained-artifact)
+
+### [FM9G4B-V RGB 多模态训练](https://github.com/xingjieke832-stack/fm9g4bv-rgb-training)
+
+完成四轮 RGB LoRA 实验，包括标注检查、数据拆分、跨批次评估与 adapter 移植。第 4 轮配置 **3,350 张训练图**、100 张验证和 100 张测试，共 **837 次优化步**；测试微平均精确率 50.5%、召回率 50.2%，比赛识别精度仍待验收。
+
+<p align="center"><img src="assets/rgb-round4-preview.jpg" alt="RGB 第四轮随机预测预览，绿色真值框、红色预测框" width="440" /><br><sub>第四轮随机测试图预测与标注对照 · 绿色真值，红色预测</sub></p>
+
+[第四轮训练报告](https://github.com/xingjieke832-stack/fm9g4bv-rgb-training/blob/main/progress/2026-09-19-rgb-round4.md) · [量化部署方案](https://github.com/xingjieke832-stack/fm9g4bv-rgb-training/blob/main/docs/QUANTIZATION.md)
 
 ## 正在推进 · Current focus
 

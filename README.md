@@ -52,7 +52,7 @@
 
 完成三轮 BF16 LoRA 训练及同图评估，保存 adapter 权重、训练日志、逐图预测与实际地图离线验证。第 3 轮在相似生成图的 30 张旧回归集上平均 IoU 达 **0.5867**；实际地图定位仍待验收。
 
-<p align="center"><img src="assets/rescue-grid-validation.png" alt="比赛镜像历史栅格图第二轮模型预测叠框，有明显位置偏差" width="440" /><br><sub>实际生成地图的离线预测叠框</sub></p>
+<p align="center"><img src="assets/rescue-grid-round3-sample0096.png" alt="第三轮旧回归集精选样本 0096 的原始模型预测，三个目标框平均 IoU 0.723" width="100%" /><br><sub>第三轮旧回归集精选样本 0096 · 原始模型预测 · 三框平均 IoU 0.723</sub></p>
 
 [地图验证](https://github.com/xingjieke832-stack/fm9g4bv-rescue/tree/main/evaluation/competition_map) · [模型权重与复现](https://github.com/xingjieke832-stack/fm9g4bv-rescue#trained-artifact)
 

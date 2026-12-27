@@ -38,12 +38,6 @@
 
 ![ROS2 Jazzy](assets/badges/ros2.svg) ![ORB-SLAM3](assets/badges/orb-slam3.svg) ![Autonomous Navigation](assets/badges/navigation.svg) ![Obstacle Avoidance](assets/badges/avoidance.svg) ![Person Following](assets/badges/following.svg) ![Int4 / NF4](assets/badges/quantization.svg)
 
-## GitHub 贡献统计 · Contribution activity
-
-<p align="center"><a href="https://github.com/xingjieke832-stack"><img src="assets/contribution-stats.svg" width="100%" alt="过去 12 个月的 GitHub 贡献次数、提交、Issue、Pull Request、公开仓库及每日贡献热力图" /></a></p>
-
-<p align="center"><sub>数据来自 GitHub 贡献日历 · 每日自动刷新 · <a href="https://github.com/xingjieke832-stack/xingjieke832-stack/actions/workflows/contribution-stats.yml">更新记录</a></sub></p>
-
 ## 项目展示 · Featured projects
 
 ### [Flyshark 无人机自主导航研究](https://github.com/xingjieke832-stack/flyshark-drone-research)

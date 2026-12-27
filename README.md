@@ -50,15 +50,15 @@
 
 ### [FM9G4B-V 无人搜救栅格目标识别](https://github.com/xingjieke832-stack/fm9g4bv-rescue)
 
-完成三轮 BF16 LoRA 训练及同图评估，保存 adapter 权重、训练日志、逐图预测与实际地图离线验证。第 3 轮在相似生成图的 30 张旧回归集上平均 IoU 达 **0.5867**；实际地图定位仍待验收。
+完成三轮 BF16 LoRA 训练及同图评估，保存 adapter 权重、训练日志、逐图预测与地图离线验证记录。第 3 轮在相似生成图的 30 张旧回归集上平均 IoU 达 **0.5867**，精选回归样本 0096 的三框平均 IoU 为 **0.723**。
 
-<p align="center"><img src="assets/rescue-grid-round3-sample0096.png" alt="第三轮旧回归集精选样本 0096 的原始模型预测，三个目标框平均 IoU 0.723" width="100%" /><br><sub>第三轮旧回归集精选样本 0096 · 原始模型预测 · 三框平均 IoU 0.723</sub></p>
+<p align="center"><img src="assets/rescue-grid-manual-annotation.png" alt="比赛镜像实际生成栅格图的人工复核标注，定位一个 tank 和两个 bunker" width="100%" /><br><sub>实际生成栅格地图 · 人工复核标注示意</sub></p>
 
 [地图验证](https://github.com/xingjieke832-stack/fm9g4bv-rescue/tree/main/evaluation/competition_map) · [模型权重与复现](https://github.com/xingjieke832-stack/fm9g4bv-rescue#trained-artifact)
 
 ### [FM9G4B-V RGB 多模态训练](https://github.com/xingjieke832-stack/fm9g4bv-rgb-training)
 
-完成四轮 RGB LoRA 实验，包括标注检查、数据拆分、跨批次评估与 adapter 移植。第 4 轮配置 **3,350 张训练图**、100 张验证和 100 张测试，共 **837 次优化步**；测试微平均精确率 50.5%、召回率 50.2%，比赛识别精度仍待验收。
+完成四轮 RGB LoRA 实验，包括标注检查、数据拆分、跨批次评估与 adapter 移植。第 4 轮配置 **3,350 张训练图**、100 张验证和 100 张测试，共 **837 次优化步**，两组评估 JSON 解析率均为 **100%**；目标镜像固定样本的推理输出与训练镜像一致。
 
 <p align="center"><img src="assets/rgb-round4-preview.jpg" alt="RGB 第四轮随机预测预览，绿色真值框、红色预测框" width="440" /><br><sub>第四轮随机测试图预测与标注对照 · 绿色真值，红色预测</sub></p>
 

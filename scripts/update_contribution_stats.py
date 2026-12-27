@@ -95,12 +95,15 @@ def render(user):
     step = min(16.1, 849 / max(1, len(weeks)))
     cell = step - 3
     previous_month = None
+    last_label_week = -3
     for wi, week in enumerate(weeks):
         first = dt.date.fromisoformat(week["contributionDays"][0]["date"])
         month = first.strftime("%b")
         if month != previous_month:
-            pieces.append(f'<text x="{57 + wi * step:.1f}" y="169" font-size="12" fill="#a6ccd7">{month}</text>')
             previous_month = month
+            if (wi > 0 or first.day <= 21) and wi - last_label_week >= 3:
+                pieces.append(f'<text x="{57 + wi * step:.1f}" y="169" font-size="12" fill="#a6ccd7">{month}</text>')
+                last_label_week = wi
         for day in week["contributionDays"]:
             x = 57 + wi * step
             y = 179 + day["weekday"] * 16
